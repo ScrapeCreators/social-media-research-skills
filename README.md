@@ -96,6 +96,16 @@ The workflow skills should use `scrapecreators-api` as the data layer when they 
 5. **Exact language matters** — preserve useful comments, hooks, captions, and transcript quotes verbatim.
 6. **Keep outputs actionable** — end with patterns, recommendations, test ideas, or a CSV when useful.
 
+## Direct API, Transcript & MCP Links
+
+Need to call the underlying public social data endpoints directly from your app, script, or AI agent?
+
+- **CLI & MCP Server:** [`ScrapeCreators/scrapecreators-cli`](https://github.com/ScrapeCreators/scrapecreators-cli) (`npm install -g @scrapecreators/cli`)
+- **Official TypeScript SDK:** [`ScrapeCreators/scrapecreators-sdk-typescript`](https://github.com/ScrapeCreators/scrapecreators-sdk-typescript)
+- **Platform Scraping APIs:** [TikTok Scraper API](https://scrapecreators.com/tiktok-api) | [Instagram Scraper API](https://scrapecreators.com/instagram-api) | [YouTube Scraper & Transcript API](https://scrapecreators.com/youtube-api) | [Reddit Scraper API](https://scrapecreators.com/reddit-api) | [Twitter / X Scraper API](https://scrapecreators.com/twitter-api) | [Meta Ad Library API](https://scrapecreators.com/facebookAdLibrary-api)
+- **Video Transcript APIs:** [YouTube Transcript API](https://scrapecreators.com/youtube-transcript-api) | [TikTok Transcript API](https://scrapecreators.com/tiktok-transcript-api) | [Instagram Transcript API](https://scrapecreators.com/instagram-transcript-api)
+- **Creator & Influencer Data:** [Instagram Profile API](https://scrapecreators.com/instagram-profile-api) | [TikTok Profile API](https://scrapecreators.com/tiktok-profile-api) | [Free Public Tools](https://scrapecreators.com/free-tools)
+
 ## Links
 
 - [ScrapeCreators](https://scrapecreators.com)
